@@ -1,5 +1,7 @@
 # TheCrawler
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-manchittlab-thecrawler-4f469c57/badge.svg)](https://www.tensorblock.co/mcp/servers/github-manchittlab-thecrawler-4f469c57)
+
 Web scraper + validated extraction contracts for AI agents. PDF/DOCX, markdown, JSON-LD/microdata/commerce/forms/analytics detection, no-LLM readiness diagnostics, structured errors, standard User-Agent compatibility, retry/timeout, optional in-memory cache. Adaptive Cheerio→Playwright. Open source, AGPL-3.0.
 
 ## Install
